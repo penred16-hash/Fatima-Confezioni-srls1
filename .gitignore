@@ -1,0 +1,6 @@
+/data/*.sqlite
+/data/*.sqlite-*
+/backups/
+/config/local.php
+.env
+.env.*
